@@ -69,3 +69,24 @@ body:has(.page-beacon) .x-alt:before{--shot:url(img/6.webp)}
 .sky10 canvas{position:absolute;left:0;top:0;pointer-events:none;animation:x-drift 16s ease-in-out infinite alternate}
 .headline10 p{font-size:clamp(20px,2.6vw,30px);color:#ffd9bd;letter-spacing:-.01em}
 .x-tagline{color:#ff9a62;font-weight:600;font-size:clamp(15px,1.5vw,19px);margin-bottom:8px}
+
+/* each prime product has its own light behind its logo */
+.card10.tone-woko,.module10.tone-woko{--accent:255 122 40}
+.card10.tone-beacon,.module10.tone-beacon{--accent:168 85 247}
+.card10.tone-zen,.module10.tone-zen{--accent:205 214 228}
+[class*="tone-"] .gem10:before,[class*="tone-"] .gem10:after{content:"";position:absolute;inset:0;margin:auto;height:100%;aspect-ratio:1;z-index:-1;pointer-events:none;border-radius:50%}
+/* WOKO: orange glow with rising embers */
+.tone-woko .gem10:before{background:radial-gradient(closest-side,rgb(255 140 40/.75),rgb(255 90 10/.32) 50%,transparent);animation:x-ember 2.8s ease-in-out infinite alternate}
+.tone-woko .gem10:after{border-radius:0;background:radial-gradient(circle 3px at 22% 72%,#ffb366,transparent),radial-gradient(circle 2px at 38% 88%,#ff8a30,transparent),radial-gradient(circle 4px at 68% 80%,#ffa040,transparent),radial-gradient(circle 2px at 80% 60%,#ffd19a,transparent),radial-gradient(circle 3px at 55% 94%,#ff7a20,transparent),radial-gradient(circle 2px at 14% 52%,#ffc080,transparent);animation:x-rise 3.2s linear infinite}
+@keyframes x-ember{from{transform:scale(.82);opacity:.65}to{transform:scale(1.14);opacity:1}}
+@keyframes x-rise{0%{transform:translateY(14%);opacity:0}25%{opacity:1}100%{transform:translateY(-32%);opacity:0}}
+/* Beacon: purple signal rings and a radar sweep */
+.tone-beacon .gem10:before{background:repeating-radial-gradient(circle,transparent 0 13px,rgb(180 100 255/.6) 15px,transparent 18px 34px);-webkit-mask-image:radial-gradient(closest-side,#000 30%,transparent);mask-image:radial-gradient(closest-side,#000 30%,transparent);animation:x-ping 2.4s linear infinite}
+.tone-beacon .gem10:after{background:conic-gradient(rgb(190 120 255/.75),rgb(140 60 255/.18) 70deg,transparent 110deg 360deg),radial-gradient(closest-side,rgb(140 60 240/.5),transparent);-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent);mask-image:radial-gradient(closest-side,#000 55%,transparent);animation:x-turn 3.6s linear infinite}
+@keyframes x-ping{0%{transform:scale(.6);opacity:0}30%{opacity:1}100%{transform:scale(1.5);opacity:0}}
+@keyframes x-turn{to{transform:rotate(1turn)}}
+/* Atom Zen: brushed metal rays with a passing sheen */
+.tone-zen .gem10:before{background:repeating-conic-gradient(rgb(230 238 250/.34) 0 6deg,transparent 14deg 24deg,rgb(160 175 200/.2) 30deg,transparent 36deg 45deg);-webkit-mask-image:radial-gradient(closest-side,#000 25%,transparent);mask-image:radial-gradient(closest-side,#000 25%,transparent);animation:x-turn 28s linear infinite}
+.tone-zen .gem10:after{background:linear-gradient(115deg,transparent 38%,rgb(255 255 255/.55) 49%,rgb(190 205 230/.15) 55%,transparent 64%) 0 0/300% 100%,radial-gradient(closest-side,rgb(215 225 242/.42),transparent);animation:x-sheen 4.5s ease-in-out infinite}
+@keyframes x-sheen{0%{background-position:100% 0,0 0}60%,100%{background-position:0 0,0 0}}
+@media(prefers-reduced-motion:reduce){[class*="tone-"] .gem10:before,[class*="tone-"] .gem10:after{animation:none}}
