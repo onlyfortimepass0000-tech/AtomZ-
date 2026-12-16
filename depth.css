@@ -64,3 +64,8 @@ body:has(.page-beacon) .x-alt:before{--shot:url(img/6.webp)}
 @keyframes x-breathe{to{transform:scale(1.06)}}
 @media(max-width:760px){[data-view="studio"] .studioimage10{height:72svh}}
 @media(prefers-reduced-motion:reduce){[data-view="studio"] .studioimage10 img{animation:none!important}}
+
+/* rotating planet: canvas copies the picture's box and breathing */
+.sky10 canvas{position:absolute;left:0;top:0;pointer-events:none;animation:x-drift 16s ease-in-out infinite alternate}
+.headline10 p{font-size:clamp(20px,2.6vw,30px);color:#ffd9bd;letter-spacing:-.01em}
+.x-tagline{color:#ff9a62;font-weight:600;font-size:clamp(15px,1.5vw,19px);margin-bottom:8px}
