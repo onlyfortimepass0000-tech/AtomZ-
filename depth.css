@@ -42,3 +42,17 @@
 .x-stage .x-fire{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);white-space:nowrap}
 @media(max-width:560px){.x-row{grid-template-columns:92px 1fr 70px;font-size:13px}}
 @media(prefers-reduced-motion:reduce){.x-marquee div{animation:none}.x-flow li{opacity:1;transform:none;transition:none}}
+
+/* moving photos behind the text */
+.x-band{position:relative;isolation:isolate}
+.x-band:before{content:"";position:absolute;inset:-8%;z-index:-2;background:var(--shot,url(img/field.webp)) center/cover;animation:x-drift 18s ease-in-out infinite alternate}
+.x-band:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0a0806d9,#0a080699 45%,#0a0806d9)}
+.x-alt:before{--shot:url(img/meeting.webp);animation-direction:alternate-reverse}
+body:has(.page-woko) .x-band:not(.x-alt):before{--shot:url(img/3.webp)}
+body:has(.page-beacon) .x-band:not(.x-alt):before{--shot:url(img/15.webp)}
+body:has(.page-beacon) .x-alt:before{--shot:url(img/6.webp)}
+.x-first:before{--shot:url(img/studio.webp)}
+.x-blastband:before{--shot:url(img/rise.webp)}
+.cover .photo img,.sky10 img{animation:x-drift 16s ease-in-out infinite alternate}
+@keyframes x-drift{from{transform:scale(1.04) translate3d(-2%,-1%,0)}to{transform:scale(1.18) translate3d(2%,2%,0)}}
+@media(prefers-reduced-motion:reduce){.x-band:before,.cover .photo img,.sky10 img{animation:none}}
