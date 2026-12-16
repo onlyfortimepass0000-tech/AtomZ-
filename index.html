@@ -1,676 +1,93 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ATOMZ — We make growth inevitable.</title>
-  <meta name="description" content="ATOMZ is a growth partner for ambitious creators and founders. We turn content and attention into a personal brand and a real business. Build relentlessly. Compound consistently." />
-  <meta name="theme-color" content="#F5F5F0" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#0E0E10" media="(prefers-color-scheme: dark)" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="canonical" href="https://atomz.online/" />
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="ATOMZ — We make growth inevitable." />
-  <meta property="og:description" content="A growth partner for creators and founders. Content and attention, turned into a real business." />
-  <meta property="og:url" content="https://atomz.online/" />
-  <meta property="og:site_name" content="ATOMZ" />
-
-  <!-- Organization Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "ATOMZ",
-    "url": "https://atomz.online/",
-    "logo": "https://atomz.online/assets/images/logo.png",
-    "description": "Growth partner for creators and founders. We build digital tools, content workflows, and campaigns.",
-    "contactPoint": [
-      {
-        "@type": "ContactPoint",
-        "telephone": "+91-9099939034",
-        "contactType": "customer service",
-        "url": "https://wa.me/919099939034"
-      },
-      {
-        "@type": "ContactPoint",
-        "telephone": "+91-8108870798",
-        "contactType": "customer service",
-        "url": "https://wa.me/918108870798"
-      }
-    ],
-    "sameAs": [
-      "https://instagram.com/at261062",
-      "https://instagram.com/raj117m"
-    ]
-  }
-  </script>
-
-  <!-- Fonts: preconnect + swap for fast first paint -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" />
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
-
-  <!-- Tailwind CSS & Configuration for Creator Dossier -->
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    "colors": {
-                            "on-primary-fixed-variant": "#7c2e00",
-                            "surface-container-highest": "#353534",
-                            "surface": "#131313",
-                            "on-tertiary-fixed-variant": "#00497b",
-                            "secondary": "#c6c6c7",
-                            "surface-variant": "#353534",
-                            "outline": "#aa8a7d",
-                            "primary": "#ffb596",
-                            "primary-container": "#ff6600",
-                            "on-secondary-container": "#b4b5b5",
-                            "on-primary-fixed": "#360f00",
-                            "on-primary-container": "#561d00",
-                            "primary-fixed-dim": "#ffb596",
-                            "secondary-container": "#454747",
-                            "error-container": "#93000a",
-                            "on-secondary-fixed": "#1a1c1c",
-                            "surface-dim": "#131313",
-                            "background": "#131313",
-                            "on-error-container": "#ffdad6",
-                            "surface-bright": "#393939",
-                            "surface-container-lowest": "#0e0e0e",
-                            "outline-variant": "#5a4136",
-                            "on-tertiary-fixed": "#001d35",
-                            "error": "#ffb4ab",
-                            "tertiary-fixed-dim": "#9ccaff",
-                            "text-secondary": "#A0A0A0",
-                            "tertiary-container": "#009cfc",
-                            "inverse-surface": "#e5e2e1",
-                            "surface-container-low": "#1c1b1b",
-                            "on-surface": "#e5e2e1",
-                            "inverse-on-surface": "#313030",
-                            "on-background": "#e5e2e1",
-                            "tertiary-fixed": "#d0e4ff",
-                            "secondary-fixed-dim": "#c6c6c7",
-                            "on-tertiary-container": "#003155",
-                            "on-error": "#690005",
-                            "surface-container-high": "#2a2a2a",
-                            "text-primary": "#FFFFFF",
-                            "surface-medium": "#121212",
-                            "on-secondary": "#2f3131",
-                            "on-secondary-fixed-variant": "#454747",
-                            "surface-tint": "#ffb596",
-                            "tertiary": "#9ccaff",
-                            "inverse-primary": "#a33e00",
-                            "surface-container": "#201f1f",
-                            "on-primary": "#581e00",
-                            "surface-deep": "#000000",
-                            "primary-fixed": "#ffdbcd",
-                            "on-surface-variant": "#e3bfb1",
-                            "surface-light": "#1C1C1C",
-                            "on-tertiary": "#003256",
-                            "secondary-fixed": "#e2e2e2"
-                    },
-                    "borderRadius": {
-                            "DEFAULT": "0.125rem",
-                            "lg": "0.25rem",
-                            "xl": "0.5rem",
-                            "full": "0.75rem"
-                    },
-                    "spacing": {
-                            "margin-desktop": "64px",
-                            "unit": "8px",
-                            "margin-mobile": "20px",
-                            "container-max": "1280px",
-                            "gutter": "24px"
-                    },
-                    "fontFamily": {
-                            "label-md": ["JetBrains Mono"],
-                            "headline-md": ["Sora"],
-                            "display-lg": ["Sora"],
-                            "body-lg": ["Inter"],
-                            "body-md": ["Inter"],
-                            "label-sm": ["JetBrains Mono"],
-                            "headline-lg-mobile": ["Sora"],
-                            "headline-lg": ["Sora"]
-                    },
-                    "fontSize": {
-                            "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "500"}],
-                            "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
-                            "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
-                            "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
-                            "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
-                            "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}],
-                            "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
-                            "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}]
-                    }
-                }
-            }
-        }
-  </script>
-
-  <link rel="stylesheet" href="assets/css/atomz.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ATOMZ — Software & Growth Studio</title>
+<meta name="description" content="ATOMZ builds digital assets and custom business software. Explore Sales Booster, the ATOMZ Beacon pilot, WOKO and ATOM ZEN.">
+<meta name="theme-color" content="#030303">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preload" as="font" href="assets/display.woff" type="font/woff" crossorigin><link rel="preload" href="img/rise.webp" as="image"><link rel="icon" type="image/svg+xml" href="assets/brand.svg">
+<link rel="preload" href="assets/regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/demi.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="main.css"><link rel="stylesheet" href="studio9.css"><link rel="stylesheet" href="orbit.css"><script type="module" src="atom.js"></script>
+<script defer src="projects.js"></script><script defer src="preview.js"></script><script defer src="main.js"></script>
 </head>
-<body>
-  <!-- Ambient slow-moving background animation & scroll-interactive kinetic motion element -->
-  <div class="ambient-bg" aria-hidden="true">
-    <div class="ambient-bg__orb ambient-bg__orb--1"></div>
-    <div class="ambient-bg__orb ambient-bg__orb--2"></div>
-    
-    <!-- Static floating orbital constellation (interactive with scroll & fades out as you scroll) -->
-    <div class="ambient-kinetic-wrap" id="ambientKinetic">
-      <svg class="ambient-kinetic-svg" viewBox="0 0 1000 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="akGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#FF4D2E" stop-opacity="0.65" />
-            <stop offset="50%" stop-color="#FF8C00" stop-opacity="0.3" />
-            <stop offset="100%" stop-color="#FF4D2E" stop-opacity="0.05" />
-          </linearGradient>
-          <linearGradient id="akGrad2" x1="100%" y1="0%" x2="0%" y2="100%">
-            <stop offset="0%" stop-color="#FFA07A" stop-opacity="0.45" />
-            <stop offset="50%" stop-color="#FF6644" stop-opacity="0.25" />
-            <stop offset="100%" stop-color="#FF4D2E" stop-opacity="0.05" />
-          </linearGradient>
-          <radialGradient id="akGlow" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stop-color="#FF4D2E" stop-opacity="0.22" />
-            <stop offset="50%" stop-color="#FF6644" stop-opacity="0.08" />
-            <stop offset="100%" stop-color="#FF4D2E" stop-opacity="0" />
-          </radialGradient>
-        </defs>
-        
-        <!-- Central radiant energy glow -->
-        <circle cx="500" cy="500" r="320" fill="url(#akGlow)" />
+<body class="studio">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol id="wa" viewBox="0 0 24 24"><path d="M3 21.35l1.27-4.6A9.5 9.5 0 1 1 7.6 20z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.64 6.95c-.63 0-1.55 1.1-1.55 2.38 0 1.57 1.29 3.29 2.8 4.82 1.43 1.42 3.81 2.68 5.41 2.47 1.42-.19 2.17-1.37 2.03-2.39-.03-.19-2.53-1.46-2.79-1.34-.23.1-.85 1.16-1.24 1.24-.44.08-1.47-.6-2.12-1.19-.59-.53-1.38-1.54-1.47-1.98-.08-.32.95-1.04.95-1.39 0-.36-.92-2.46-1.14-2.56-.19-.09-.48-.06-.88-.06z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="7.5" height="7.5" rx="1.5"/><rect x="14" y="2.5" width="7.5" height="7.5" rx="1.5"/><rect x="2.5" y="14" width="7.5" height="7.5" rx="1.5"/><rect x="14" y="14" width="7.5" height="7.5" rx="1.5"/></symbol>
+<symbol id="spin" viewBox="0 0 26 24"><ellipse cx="13" cy="12" rx="5.8" ry="10.1" transform="rotate(36 13 12)"/><path d="M4 8C.4 10 .2 13.5 6.4 15.2c4.5 1.2 11.1 1.1 15.2-1 4-2 2.5-5.3-2.1-6.7"/><circle cx="20.5" cy="14.7" r="1.6" fill="currentColor"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="M12 0v24M0 12h24M3.52 3.52l16.96 16.96M3.52 20.48 20.48 3.52" stroke-width="4.4"/></symbol>
 
-        <!-- Orbital Ring 1: Primary wide trajectory with orbital bodies -->
-        <g class="ak-ring ak-ring--1">
-          <ellipse cx="500" cy="500" rx="440" ry="210" stroke="url(#akGrad1)" stroke-width="1.2" stroke-dasharray="6 14" />
-          <circle cx="940" cy="500" r="4.5" fill="#FF4D2E" opacity="0.85" />
-          <circle cx="60" cy="500" r="3" fill="#FF8C00" opacity="0.65" />
-        </g>
-
-        <!-- Orbital Ring 2: Tilted counter-orbit -->
-        <g class="ak-ring ak-ring--2">
-          <ellipse cx="500" cy="500" rx="380" ry="180" stroke="url(#akGrad2)" stroke-width="1.2" />
-          <circle cx="500" cy="320" r="3.5" fill="#FF6644" opacity="0.8" />
-          <circle cx="500" cy="680" r="2.5" fill="#FFA07A" opacity="0.6" />
-        </g>
-
-        <!-- Orbital Ring 3: Concentric harmonic boundary -->
-        <g class="ak-ring ak-ring--3">
-          <ellipse cx="500" cy="500" rx="270" ry="270" stroke="url(#akGrad1)" stroke-width="1" stroke-dasharray="4 8" opacity="0.45" />
-          <circle cx="500" cy="500" r="160" stroke="#FF4D2E" stroke-width="0.75" stroke-dasharray="2 12" opacity="0.35" />
-        </g>
-
-        <!-- Core Geometric Stencil Mark -->
-        <g class="ak-core-glyph">
-          <path d="M 460 540 L 460 460 L 540 460 L 540 484 L 490 484 L 540 540 L 460 540 Z" stroke="url(#akGrad1)" stroke-width="1.2" stroke-linejoin="round" opacity="0.45" />
-        </g>
-      </svg>
-    </div>
-
-    <!-- Secondary Harmonic Node (Bottom-Left depth) -->
-    <div class="ambient-kinetic-wrap ambient-kinetic-wrap--secondary" id="ambientKineticSec">
-      <svg class="ambient-kinetic-svg" viewBox="0 0 1000 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="500" cy="500" r="280" fill="url(#akGlow)" />
-        <g class="ak-ring ak-ring--2">
-          <ellipse cx="500" cy="500" rx="420" ry="200" stroke="url(#akGrad2)" stroke-width="1" stroke-dasharray="8 16" />
-          <circle cx="920" cy="500" r="3.5" fill="#FF8C00" opacity="0.7" />
-        </g>
-        <g class="ak-ring ak-ring--1">
-          <ellipse cx="500" cy="500" rx="320" ry="320" stroke="url(#akGrad1)" stroke-width="0.85" opacity="0.4" />
-        </g>
-      </svg>
-    </div>
+<symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M4 17.2A9.5 9.5 0 1 1 8 20.6l-5 1z"/><path d="M8 11.8h.01m4 0h.01m4 0h.01" stroke-width="2.7"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 6 6"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M4 9v6M9 4v16M14 7v10M19 10v4" stroke-width="2"/></symbol>
+<symbol id="orbit" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></symbol>
+</svg>
+<a class="skip" href="#suite">Skip to suite</a>
+<header><div class="edge"><a class="identity" href="#home" aria-label="AtomZ home"><img src="assets/brand.svg" alt="" width="48" height="34"><span>AtomZ</span></a><button class="talk9" data-open="contact" data-topic="a project">Let’s talk <i class="ne8" aria-hidden="true"></i></button></div></header>
+<main>
+<section class="screen" data-view="home" aria-label="Home">
+<div class="journey10"><section class="horizon10" aria-label="AtomZ digital studio">
+<div class="sky10"><img src="img/rise.webp" alt="" width="1672" height="940" fetchpriority="high"></div>
+<div class="object10" role="button" aria-label="Spin the 3D AtomZ logo. Use left or right arrows to turn." tabindex="0">
+<img src="assets/intro.webp" alt="" fetchpriority="high" width="780" height="650"><canvas width="780" height="650" aria-hidden="true"></canvas></div>
+<div class="headline10"><div class="location10"><b></b>Digital studio <span>/</span> Mumbai, IN</div>
+<h1>AtomZ</h1><p>Websites, 3D experiences and software built around the way you work.</p>
+<div class="heroactions"><a class="solid10" href="#projects">View projects <i class="ne8" aria-hidden="true"></i></a><a class="ghost10" href="#suite">Our suite <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></div>
+<div class="hint10"><button data-shelf><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>Scroll to explore</button><span class="drag10"><svg viewBox="0 0 32 22"><path d="M7 8c-9 2-6 8 9 8s20-7 8-9m-4 6-4 3 4 3"/><circle cx="16" cy="8" r="5"/></svg> Drag to rotate</span></div>
+</section></div>
+<section class="riser10" aria-label="Explore our products">
+<div class="linehead"><div><span class="chapter10">01 / Products</span><h2>The suite</h2></div><a class="link9" href="#suite">Explore suite <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+<div class="carousel10"><a class="card10 tone-woko" href="#woko"><span class="tag10">01 / 03</span><div class="gem10"><img class="sig10" alt="" loading="lazy" src="assets/woko.webp" width="640" height="640"><div class="ledge10"></div></div><div class="meta10"><h3>WOKO</h3><i class="ne8" aria-hidden="true"></i></div><p>Working capital optimizer</p></a><a class="card10 tone-beacon" href="#beacon"><span class="tag10">02 / 03</span><div class="gem10"><img class="sig10" alt="" loading="lazy" src="assets/beacon.webp" width="640" height="640"><div class="ledge10"></div></div><div class="meta10"><h3>Beacon</h3><i class="ne8" aria-hidden="true"></i></div><p>Local growth network</p></a><a class="card10 tone-zen" href="#zen"><span class="tag10">03 / 03</span><div class="gem10"><img class="sig10" alt="" loading="lazy" src="assets/zen.webp" width="640" height="640"><div class="ledge10"></div></div><div class="meta10"><h3>Atom Zen</h3><i class="ne8" aria-hidden="true"></i></div><p>Custom software & services</p></a></div><div class="navigator10"><button aria-label="Previous product" data-shift="-1"><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button><div class="meter10"><i></i></div><button aria-label="Next product" data-shift="1"><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div></section>
+<div class="linehead reveal"><div><span class="chapter10">02 / Selected builds</span><h2>Projects</h2></div><a class="link9" href="#projects">View all <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+<div class="works9"><button class="work9" data-case="21"><span class="thumbnail t21"><img alt="" src="img/21.webp" width="1254" height="622" loading="lazy" decoding="async"></span>
+ <span class="workname">Meats & Plants Shop OS <i class="ne8" aria-hidden="true"></i></span><span class="category">Restaurant operations</span></button><button class="work9" data-case="7"><span class="thumbnail t7"><img alt="" src="img/7.webp" width="1254" height="622" loading="lazy" decoding="async"></span>
+ <span class="workname">Moko v7 <i class="ne8" aria-hidden="true"></i></span><span class="category">Café club and games</span></button></div>
+<article class="row9 field9 reveal"><div class="example8"></div><div class="info9"><small class="micro">Inside SM Cafinity</small><h2>One order,<br>two screens.</h2><p>Place a sample order from table six. Watch it appear in the kitchen queue.</p><button class="link9" data-open="contact" data-topic="a digital ordering system">Discuss an ordering system <i class="ne8" aria-hidden="true"></i></button></div></article>
+<footer class="ending"><div class="talkplate10"><small class="micro">Open to collaborations</small><h2>Have an idea?<br><button class="invite" data-open="contact" data-topic="a project">Let’s talk <i class="ne8" aria-hidden="true"></i></button></h2></div>
+<div class="floor"><span>© AtomZ Studio</span><span>Mumbai, India</span><a class="link9" href="https://atomz.online/horizon-preview.html">Client portal <i class="ne8" aria-hidden="true"></i></a></div></footer></section>
+<section class="screen inner9" data-view="suite" aria-label="Suite" hidden><h1>The suite</h1>
+<nav class="jumper" aria-label="Jump to product"><a class="link9" href="#woko">WOKO <i class="ne8" aria-hidden="true"></i></a><a class="link9" href="#beacon">Beacon <i class="ne8" aria-hidden="true"></i></a><a class="link9" href="#zen">Atom Zen <i class="ne8" aria-hidden="true"></i></a></nav>
+<div class="rackstack"><article class="module10 tone-woko" data-stop="woko"><div class="rack10"><span class="tag10">01</span><strong>WOKO</strong><span class="code10">Working capital optimizer</span></div><div class="unit10"><div class="gem10"><img class="sig10" alt="" loading="lazy" src="assets/woko.webp" width="640" height="640"><div class="ledge10"></div></div><div class="info9"><small class="micro">Working capital optimizer</small><h2>WOKO</h2><h3>What should you reorder?</h3><p>Compare what you have on the shelf with what you expect to sell. Decide which orders can wait and where to put your cash first.</p><div class="cta"><a class="btn9" href="woko.html">Try a stock decision <i class="ne8" aria-hidden="true"></i></a><button class="link9" data-open="contact" data-topic="WOKO">Ask us <i class="ne8" aria-hidden="true"></i></button></div></div></div></article><article class="module10 tone-beacon" data-stop="beacon"><div class="rack10"><span class="tag10">02</span><strong>Beacon</strong><span class="code10">Local growth network</span></div><div class="unit10"><div class="gem10"><img class="sig10" alt="" loading="lazy" src="assets/beacon.webp" width="640" height="640"><div class="ledge10"></div></div><div class="info9"><small class="micro">Local growth network</small><h2>Beacon</h2><h3>Who needs a table at 3 pm?</h3><p>Our pilot connects cafés with nearby groups looking for a regular place to meet. Follow a booking through to the bill to see what it brought in.</p><div class="cta"><a class="btn9" href="beacon.html">Explore the pilot <i class="ne8" aria-hidden="true"></i></a><button class="link9" data-open="contact" data-topic="Beacon">Ask us <i class="ne8" aria-hidden="true"></i></button></div></div></div></article><article class="module10 tone-zen" data-stop="zen"><div class="rack10"><span class="tag10">03</span><strong>Atom Zen</strong><span class="code10">Custom software & services</span></div><div class="unit10"><div class="gem10"><img class="sig10" alt="" loading="lazy" src="assets/zen.webp" width="640" height="640"><div class="ledge10"></div></div><div class="info9"><small class="micro">Custom software & services</small><h2>Atom Zen</h2><h3>What could your team stop doing twice?</h3><p>An order on your website can update stock and land on a kitchen screen. Choose the parts your team needs, then send us one brief.</p><div class="cta"><a class="btn9" href="#build">Build your brief <i class="ne8" aria-hidden="true"></i></a><button class="link9" data-open="contact" data-topic="Atom Zen">Ask us <i class="ne8" aria-hidden="true"></i></button></div></div></div></article></div><div class="svc9"><a class="link9" href="digital-assets.html">Web &amp; 3D <i class="ne8" aria-hidden="true"></i></a><a class="link9" href="sales-booster.html">Sales Booster <i class="ne8" aria-hidden="true"></i></a></div>
+<footer class="ending"><div class="talkplate10"><small class="micro">Open to collaborations</small><h2>Have an idea?<br><button class="invite" data-open="contact" data-topic="a project">Let’s talk <i class="ne8" aria-hidden="true"></i></button></h2></div>
+<div class="floor"><span>© AtomZ Studio</span><span>Mumbai, India</span><a class="link9" href="https://atomz.online/horizon-preview.html">Client portal <i class="ne8" aria-hidden="true"></i></a></div></footer></section>
+<section class="screen inner9" data-view="projects" aria-label="Projects" hidden><h1>Projects</h1>
+<div class="works9 archive9"><button class="work9" data-case="21"><span class="thumbnail t21"><img alt="" src="img/21.webp" width="1254" height="622" loading="lazy" decoding="async"></span>
+ <span class="workname">Meats & Plants Shop OS <i class="ne8" aria-hidden="true"></i></span><span class="category">Restaurant operations</span></button><button class="work9" data-case="18"><span class="thumbnail t18"><span class="kiloart">KILO</span></span>
+ <span class="workname">KILO <i class="ne8" aria-hidden="true"></i></span><span class="category">Gym management and training</span></button><button class="work9" data-case="6"><span class="thumbnail t6"><img alt="" src="img/6.webp" width="1254" height="622" loading="lazy" decoding="async"></span>
+ <span class="workname">Third Place Brew <i class="ne8" aria-hidden="true"></i></span><span class="category">Wi-Fi and loyalty rewards · Live</span></button><button class="work9" data-case="7"><span class="thumbnail t7"><img alt="" src="img/7.webp" width="1254" height="622" loading="lazy" decoding="async"></span>
+ <span class="workname">Moko v7 <i class="ne8" aria-hidden="true"></i></span><span class="category">Café club and games</span></button><button class="work9" data-case="15"><span class="thumbnail t15"><img alt="" src="img/15.webp" width="1254" height="622" loading="lazy" decoding="async"></span>
+ <span class="workname">Basil House <i class="ne8" aria-hidden="true"></i></span><span class="category">Bistro website</span></button><button class="work9" data-case="19"><span class="thumbnail t19"><img alt="" src="img/19.webp" width="1254" height="622" loading="lazy" decoding="async"></span>
+ <span class="workname">Pulse Gym OS <i class="ne8" aria-hidden="true"></i></span><span class="category">Gym management software</span></button><button class="work9" data-case="14"><span class="thumbnail t14"><span class="qrart">SM Cafinity<i>Table 06</i></span></span>
+ <span class="workname">SM Cafinity <i class="ne8" aria-hidden="true"></i></span><span class="category">Table ordering and staff queue</span></button><button class="work9" data-case="17"><span class="thumbnail t17"><img alt="" src="img/17.webp" width="1254" height="622" loading="lazy" decoding="async"></span>
+ <span class="workname">Kims Cafe <i class="ne8" aria-hidden="true"></i></span><span class="category">CafeFlow restaurant till</span></button><button class="work9" data-case="20"><span class="thumbnail t20"><img alt="" src="img/20.webp" width="1254" height="622" loading="lazy" decoding="async"></span>
+ <span class="workname">Attendance & payroll <i class="ne8" aria-hidden="true"></i></span><span class="category">Salary calculator and register</span></button></div><footer class="ending"><div class="talkplate10"><small class="micro">Open to collaborations</small><h2>Have an idea?<br><button class="invite" data-open="contact" data-topic="a project">Let’s talk <i class="ne8" aria-hidden="true"></i></button></h2></div>
+<div class="floor"><span>© AtomZ Studio</span><span>Mumbai, India</span><a class="link9" href="https://atomz.online/horizon-preview.html">Client portal <i class="ne8" aria-hidden="true"></i></a></div></footer></section>
+<section class="screen inner9" data-view="studio" aria-label="Studio" hidden><h1>The studio</h1>
+<div class="studioimage10"><img src="img/studio.webp" alt="A studio scene inspired by the AtomZ founders" loading="lazy" width="1200" height="800"></div><div class="people9 reveal"><div><p class="micro">Mumbai, India</p><h2>Rajdeep Malladeb<br>&amp; Aryan Thakkar</h2><p>We started AtomZ to build software with the people who use it. Show us how you take an order, check a delivery or close a shift. That’s where we start designing.</p><button class="link9" data-open="contact" data-topic="a project">Talk to us <i class="ne8" aria-hidden="true"></i></button></div>
+<div class="principle10"><p class="micro">How we work</p><p>Start with one task. Try the first version on the phone or counter where it has to work. Refine it with the people who’ll use it.</p></div></div>
+<div class="svc9"><a class="link9" href="digital-assets.html">Websites &amp; 3D <i class="ne8" aria-hidden="true"></i></a><a class="link9" href="woko.html">Inventory planning <i class="ne8" aria-hidden="true"></i></a><a class="link9" href="#project/20">Attendance &amp; payroll <i class="ne8" aria-hidden="true"></i></a><a class="link9" href="sales-booster.html">Sales Booster <i class="ne8" aria-hidden="true"></i></a></div>
+<div class="small9"><a class="link9" href="https://atomz.online/audit/">Business audit <i class="ne8" aria-hidden="true"></i></a><a class="link9" href="https://atomz.online/writing/">Writing <i class="ne8" aria-hidden="true"></i></a></div>
+<footer class="ending"><div class="talkplate10"><small class="micro">Open to collaborations</small><h2>Have an idea?<br><button class="invite" data-open="contact" data-topic="a project">Let’s talk <i class="ne8" aria-hidden="true"></i></button></h2></div>
+<div class="floor"><span>© AtomZ Studio</span><span>Mumbai, India</span><a class="link9" href="https://atomz.online/horizon-preview.html">Client portal <i class="ne8" aria-hidden="true"></i></a></div></footer></section></main><nav aria-label="Studio" class="dock">
+ <div class="track"><span class="selection"></span>
+ <a href="#home" aria-current="page"><svg class="ico" viewBox="0 0 24 24"><path d="M3 10 12 2.9 21 10v9a2 2 0 0 1-2 2h-4v-6.2H9V21H5a2 2 0 0 1-2-2Z"/></svg>Home</a>
+ <a href="#suite"><svg class="ico" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7Zm-10 10 10 5 10-5M2 17l10 5 10-5"/></svg>Suite</a>
+ <a href="#projects"><svg class="ico" viewBox="0 0 24 24"><rect x="2" y="6.5" width="20" height="14.5" rx="3"/><path d="M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M2 11q10 5 20 0m-10 1v3"/></svg>Projects</a>
+ <a href="#studio"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>Studio</a></div></nav><dialog id="detail" aria-labelledby="detail-title">
+ <button class="close round" aria-label="Close detail"><svg class="ico"><use href="#cross"/></svg></button>
+ <article id="case"></article>
+</dialog>
+<dialog id="zen" aria-labelledby="zen-title">
+ <div class="toolbar"><span class="brand">Atom Zen</span><button class="close round" aria-label="Close package builder"><svg class="ico"><use href="#cross"/></svg></button></div>
+ <div id="builder"></div>
+</dialog>
+<dialog id="contact" aria-labelledby="contact-title"><button class="close round" aria-label="Close contact"><svg class="ico"><use href="#cross"/></svg></button><div class="articlecopy"><p class="label"><b></b>Contact</p><h2 id="contact-title">Let’s talk.</h2><p>Choose a founder to reach on WhatsApp or Instagram.</p><div class="founders">
+   <div><div><strong>Rajdeep Malladeb</strong><a class="social" href="https://instagram.com/raj117m" target="_blank" rel="noopener">@raj117m</a></div><a class="pill black" href="https://wa.me/918108870798?text=Hi%20Rajdeep%2C%20I%20have%20a%20project%20for%20ATOMZ." target="_blank" rel="noopener" aria-label="WhatsApp Rajdeep"><svg class="ico"><use href="#wa"/></svg>WhatsApp</a></div>
+   <div><div><strong>Aryan Thakkar</strong><a class="social" href="https://instagram.com/at261062" target="_blank" rel="noopener">@at261062</a></div><a class="pill black" href="https://wa.me/919099939034?text=Hi%20Aryan%2C%20I%20have%20a%20project%20for%20ATOMZ." target="_blank" rel="noopener" aria-label="WhatsApp Aryan"><svg class="ico"><use href="#wa"/></svg>WhatsApp</a></div>
   </div>
-
-  <!-- ======================================================= RESTORED INTRO SCREEN: DUO-STYLE 3D FLIP + FLY TO LOGO -->
-  <div id="introLoaderOverlay" class="intro-loader-overlay" aria-hidden="true">
-    <div class="intro-loader-content">
-      <div class="duo-perspective-wrap">
-        <div id="duoLogoCard" class="duo-logo-card">
-          <!-- Face A: Solid Signature Mark -->
-          <div class="duo-face duo-face--solid">
-            <img src="assets/images/logo.png" alt="ATOMZ Logo" width="612" height="428" decoding="async" class="intro-loader-logo" />
-          </div>
-          <!-- Face B: Luminous Stencil Contour Echo -->
-          <div class="duo-face duo-face--contour">
-            <svg viewBox="0 0 100 100" class="duo-contour-svg" fill="none">
-              <!-- Outer Glow Layer -->
-              <path d="M 20 80 L 20 20 L 80 20 L 80 40 L 40 40 L 80 80 L 20 80 Z" stroke="#FF4D2E" stroke-width="4" stroke-linejoin="round" opacity="0.35" filter="drop-shadow(0 0 12px #FF4D2E)"/>
-              <!-- Mid Accent Layer -->
-              <path d="M 24 76 L 24 24 L 76 24 L 76 38 L 44 38 L 76 76 L 24 76 Z" stroke="#FF6644" stroke-width="3" stroke-linejoin="round" opacity="0.8"/>
-              <!-- Core Bright Layer -->
-              <path d="M 28 72 L 28 28 L 72 28 L 72 36 L 48 36 L 72 72 L 28 72 Z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
-            </svg>
-          </div>
-        </div>
-      </div>
-      <div id="introLoaderBrandText" class="intro-loader-brand-text">ATOM<span class="accent">Z</span></div>
-    </div>
-  </div>
-
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <!-- Signature: the compound (built by JS) -->
-  <div class="compound compound--top" aria-hidden="true"></div>
-  <aside class="compound compound--rail" aria-hidden="true"><span class="compound__cap">Z</span></aside>
-
-  <!-- ======================================================= HEADER -->
-  <header class="site-header" id="siteHeader">
-    <div class="wrap nav">
-      <a class="brand" href="/" aria-label="ATOMZ home"><img src="assets/images/logo.png" alt="ATOMZ Logo" width="612" height="428" decoding="async" class="brand__logo" />ATOM<span class="brand__z">Z</span></a>
-
-      <nav class="nav__links" aria-label="Primary">
-        <a href="/work/" class="nav-link">Work</a>
-        <a href="/atom-zen/" class="nav-link">ATOM ZEN</a>
-        <a href="/audit/" class="nav-link">Audit</a>
-        <a href="/writing/" class="nav-link">Writing</a>
-        <a href="/horizon-preview.html" class="nav-portal-link">Client Portal</a>
-      </nav>
-
-      <div class="nav__right">
-        <button class="theme-toggle" type="button" aria-label="Toggle dark theme" aria-pressed="false">
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-        </button>
-        <a class="btn nav__cta" href="https://wa.me/919099939034" target="_blank" rel="noopener">
-          <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.82c0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.98-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43l-.48-.01c-.16 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.16 1.75 2.67 4.25 3.74.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
-          <span class="btn__label-full">Talk on WhatsApp</span>
-        </a>
-        <button class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNavDropdown">
-          <span class="mobile-menu-icon" aria-hidden="true">
-            <span class="line line--1"></span>
-            <span class="line line--2"></span>
-            <span class="line line--3"></span>
-          </span>
-        </button>
-      </div>
-    </div>
-
-    <!-- Mobile Dropdown Menu (Hidden on Desktop) -->
-    <div class="mobile-nav-dropdown" id="mobileNavDropdown" aria-hidden="true">
-      <nav class="mobile-nav-list" aria-label="Mobile navigation">
-        <a href="/work/" class="mobile-nav-item">
-          <span class="mobile-nav-item__text">Work</span>
-          <span class="mobile-nav-item__arrow">→</span>
-        </a>
-        <a href="/atom-zen/" class="mobile-nav-item">
-          <span class="mobile-nav-item__text">ATOM ZEN</span>
-          <span class="mobile-nav-item__badge" style="background: rgba(255,113,59,0.15); color: #FF713B;">Configurator</span>
-        </a>
-        <a href="/audit/" class="mobile-nav-item">
-          <span class="mobile-nav-item__text">Audit</span>
-          <span class="mobile-nav-item__badge" style="background: rgba(255,77,46,0.15); color: #FF4D2E;">Free Tool</span>
-        </a>
-        <a href="/writing/" class="mobile-nav-item">
-          <span class="mobile-nav-item__text">Writing</span>
-          <span class="mobile-nav-item__arrow">→</span>
-        </a>
-        <a href="/horizon-preview.html" class="mobile-nav-item mobile-nav-item--portal">
-          <span class="mobile-nav-item__text">Client Portal</span>
-          <span class="mobile-nav-item__arrow">↗</span>
-        </a>
-        <a href="https://wa.me/919099939034" target="_blank" rel="noopener" class="mobile-nav-item mobile-nav-item--cta">
-          <span class="mobile-nav-item__text">Talk on WhatsApp</span>
-          <span class="mobile-nav-item__arrow">→</span>
-        </a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-
-    <!-- ======================================================= HERO -->
-    <section class="section hero" aria-labelledby="hero-title">
-      <div class="wrap hero__layout">
-        <div class="hero__content reveal">
-          <p class="eyebrow">Growth Partner for Creators &amp; Founders</p>
-          <h1 class="hero__headline" id="hero-title">
-            <span class="line-mask"><span class="line-inner">WE MAKE</span></span>
-            <span class="line-mask"><span class="line-inner accent">GROWTH</span></span>
-            <span class="line-mask"><span class="line-inner">INEVITABLE.</span></span>
-          </h1>
-          <p class="hero__sub">
-            We build the systems that bring businesses more customers — tools, content, and campaigns.
-          </p>
-          <div class="hero__cta-row">
-            <div class="hero__cta-group">
-              <a class="btn btn--lg btn--primary" href="https://wa.me/919099939034" target="_blank" rel="noopener">
-                Talk on WhatsApp
-                <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.82c0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.98-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43l-.48-.01c-.16 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.16 1.75 2.67 4.25 3.74.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
-              </a>
-              <a class="btn btn--lg btn--secondary" href="/work/">
-                <span>See our work</span>
-                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-            </div>
-          </div>
-        </div>
-        
-        <!-- Recurring Central Visual Motif: Sculpted ATOMZ Contour Echoes -->
-        <div class="hero__motif-col" data-reveal data-parallax="0.08">
-          <div class="atomz-sculpted-motif">
-            <div class="motif-halo"></div>
-            <!-- Multi-layer contour echoes -->
-            <div class="motif-layer motif-layer--echo-2">
-              <img src="assets/images/logo.png" alt="" aria-hidden="true" width="612" height="428" decoding="async" />
-            </div>
-            <div class="motif-layer motif-layer--echo-1">
-              <img src="assets/images/logo.png" alt="" aria-hidden="true" width="612" height="428" decoding="async" />
-            </div>
-            <div class="motif-layer motif-layer--core">
-              <img src="assets/images/logo.png" alt="ATOMZ Core Brand Symbol" width="612" height="428" decoding="async" />
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================= PROOF STRIP -->
-    <div class="proof-strip reveal" aria-label="Capabilities overview">
-      <div class="wrap proof-strip__inner">
-        <span class="proof-strip__label">What we do:</span>
-        <div class="proof-strip__items">
-          <span class="proof-strip__item">Digital tools</span>
-          <span class="proof-strip__sep" aria-hidden="true">·</span>
-          <span class="proof-strip__item">System infrastructure</span>
-          <span class="proof-strip__sep" aria-hidden="true">·</span>
-          <span class="proof-strip__item">Customized software</span>
-          <span class="proof-strip__sep" aria-hidden="true">·</span>
-          <span class="proof-strip__item">Digital assets</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- Organic Curved Section Divider 1: Hero into Services -->
-    <div class="curved-divider curved-divider--to-services" aria-hidden="true">
-      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
-        <path d="M0,0 C380,95 1060,95 1440,0 L1440,120 L0,120 Z" fill="currentColor"></path>
-      </svg>
-    </div>
-
-    <!-- ======================================================= SERVICES -->
-    <section class="section section--services" id="services" aria-labelledby="services-title">
-      <div class="wrap">
-        <div class="sec-head reveal">
-          <p class="eyebrow">What you get</p>
-          <h2 id="services-title" class="sec-headline">SYSTEMS BUILT FOR LEVERAGE</h2>
-          <p class="sec-sub">Four focused capabilities designed to drive predictable revenue and operational leverage.</p>
-        </div>
-
-        <div class="bento-grid">
-          <!-- Item 1: Digital tools -->
-          <div class="bento-card reveal" style="--stagger-delay: 0.05s;">
-            <div class="bento-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-            </div>
-            <h3 class="bento-card__title">Digital tools</h3>
-            <p class="bento-card__desc">Custom ordering platforms, internal dashboards, and interactive assets that automate manual operations.</p>
-          </div>
-
-          <!-- Item 2: System infrastructure -->
-          <div class="bento-card reveal" style="--stagger-delay: 0.1s;">
-            <div class="bento-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
-            </div>
-            <h3 class="bento-card__title">System infrastructure</h3>
-            <p class="bento-card__desc">Resilient operational backbones, database architectures, and data pipelines connecting front-of-house to backend workflows.</p>
-          </div>
-
-          <!-- Item 3: Customized software -->
-          <div class="bento-card reveal" style="--stagger-delay: 0.15s;">
-            <div class="bento-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            </div>
-            <h3 class="bento-card__title">Customized software</h3>
-            <p class="bento-card__desc">Purpose-built applications, custom APIs, and proprietary tooling tailored to eliminate your exact business bottlenecks.</p>
-          </div>
-
-          <!-- Item 4: Digital assets -->
-          <div class="bento-card reveal" style="--stagger-delay: 0.2s;">
-            <div class="bento-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
-            </div>
-            <h3 class="bento-card__title">Digital assets</h3>
-            <p class="bento-card__desc">High-converting landing pages, interactive product visualizers, and brand touchpoints engineered to capture and hold attention.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================= HOW WE WORK (dark band) -->
-    <section class="section band" id="process" aria-labelledby="process-title">
-      <div class="wrap">
-        <div class="sec-head sec-head--wide reveal">
-          <p class="eyebrow">How we work</p>
-          <h2 id="process-title">A clear, collaborative process.</h2>
-          <p class="sec-sub">Three deliberate stages from initial diagnosis to sustainable compounding.</p>
-        </div>
-
-        <div class="timeline">
-          <div class="timeline-step reveal" style="--stagger-delay: 0.05s;">
-            <div class="timeline-step__header">
-              <span class="timeline-step__badge">01</span>
-              <h3 class="timeline-step__title">We study your business</h3>
-            </div>
-            <p class="timeline-step__body">We audit operations, identify customer bottlenecks, and pinpoint high-leverage growth opportunities.</p>
-          </div>
-
-          <div class="timeline-step reveal" style="--stagger-delay: 0.1s;">
-            <div class="timeline-step__header">
-              <span class="timeline-step__badge">02</span>
-              <h3 class="timeline-step__title">We build the system</h3>
-            </div>
-            <p class="timeline-step__body">We engineer the tools, content workflows, and campaigns tailored to your specific market.</p>
-          </div>
-
-          <div class="timeline-step reveal" style="--stagger-delay: 0.15s;">
-            <div class="timeline-step__header">
-              <span class="timeline-step__badge">03</span>
-              <h3 class="timeline-step__title">You get more customers</h3>
-            </div>
-            <p class="timeline-step__body">We deploy the systems, measure revenue outcomes, and continually refine performance.</p>
-          </div>
-        </div>
-
-        <!-- ======================================================= ATOM ZEN HOME BLOCK -->
-        <div class="zen-home-block reveal">
-          <div class="zen-home-block__head">
-            <span class="zen-home-block__eyebrow">Build your package</span>
-            <h3 class="zen-home-block__title">Custom growth, configured simply.</h3>
-            <p class="zen-home-block__sub">Pick what you need and we'll put together a plan — in under two minutes.</p>
-          </div>
-
-          <div class="zen-mini-preview">
-            <div class="zen-mini-step">
-              <span class="zen-mini-step__num">1</span>
-              <div class="zen-mini-step__content">
-                <h4>Choose</h4>
-                <p>Select from our 5 core capabilities</p>
-              </div>
-            </div>
-            <div class="zen-mini-step">
-              <span class="zen-mini-step__num">2</span>
-              <div class="zen-mini-step__content">
-                <h4>Combine</h4>
-                <p>Set quantities and operational scope</p>
-              </div>
-            </div>
-            <div class="zen-mini-step">
-              <span class="zen-mini-step__num">3</span>
-              <div class="zen-mini-step__content">
-                <h4>Talk to us</h4>
-                <p>Get an instant structured plan on WhatsApp</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="zen-home-block__action">
-            <a class="btn btn--zen-primary" href="/atom-zen/">
-              <span>Open ATOM ZEN</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Organic Curved Section Divider 2: Process into Elements -->
-    <div class="curved-divider curved-divider--band-bottom" aria-hidden="true">
-      <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
-        <path d="M0,0 L1440,0 C1060,75 380,75 0,0 Z" fill="var(--band-bg)"></path>
-      </svg>
-    </div>
-
-    <!-- ======================================================= ELEMENTS (acronym as a compounding staircase) -->
-    <section class="section reveal" id="elements" aria-labelledby="elements-title">
-      <div class="wrap">
-        <div class="sec-head" data-reveal>
-          <p class="eyebrow">The elements</p>
-          <h2 id="elements-title">Five elements. Zero limits.</h2>
-        </div>
-
-        <div class="atom-wrap" data-reveal>
-          <!-- The atom: decorative, animated visual -->
-          <div class="atom" aria-hidden="true">
-            <span class="atom__ring atom__ring--1"></span>
-            <span class="atom__ring atom__ring--2"></span>
-            <span class="atom__ring atom__ring--3"></span>
-            <span class="atom__nucleus"></span>
-
-            <div class="orbit" data-k="A" style="--size:44%;--a:18deg;--dur:23s">
-              <span class="orbit__spin"><span class="electron"><span class="electron__l"><span class="electron__t">A</span></span></span></span>
-            </div>
-            <div class="orbit" data-k="T" style="--size:70%;--a:118deg;--dur:31s">
-              <span class="orbit__spin"><span class="electron"><span class="electron__l"><span class="electron__t">T</span></span></span></span>
-            </div>
-            <div class="orbit" data-k="O" style="--size:70%;--a:298deg;--dur:31s">
-              <span class="orbit__spin"><span class="electron"><span class="electron__l"><span class="electron__t">O</span></span></span></span>
-            </div>
-            <div class="orbit" data-k="M" style="--size:96%;--a:62deg;--dur:41s">
-              <span class="orbit__spin"><span class="electron"><span class="electron__l"><span class="electron__t">M</span></span></span></span>
-            </div>
-            <div class="orbit orbit--z" data-k="Z" style="--size:96%;--a:242deg;--dur:41s">
-              <span class="orbit__spin"><span class="electron"><span class="electron__l"><span class="electron__t">Z</span></span></span></span>
-            </div>
-          </div>
-
-          <!-- Legend: the real, readable meaning -->
-          <ul class="atom-legend" aria-label="What ATOMZ stands for">
-            <li class="leg" data-k="A"><span class="leg__chip">A</span><span class="leg__text"><b>Ambition</b>Aim higher than comfortable.</span></li>
-            <li class="leg" data-k="T"><span class="leg__chip">T</span><span class="leg__text"><b>Tenacity</b>Show up when it's boring.</span></li>
-            <li class="leg" data-k="O"><span class="leg__chip">O</span><span class="leg__text"><b>Ownership</b>We carry the outcome, not just the tasks.</span></li>
-            <li class="leg" data-k="M"><span class="leg__chip">M</span><span class="leg__text"><b>Momentum</b>Every month builds on the last.</span></li>
-            <li class="leg leg--z" data-k="Z"><span class="leg__chip">Z</span><span class="leg__text"><b>Zero Limits</b>No ceiling on where this goes.</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Crency-style horizontal ticker marquee -->
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker__track">
-        <span class="ticker__item">CONTENT STRATEGY <span class="ticker__dot"></span></span>
-        <span class="ticker__item"><span class="accent">BRAND GROWTH</span> <span class="ticker__dot"></span></span>
-        <span class="ticker__item">MONETIZATION <span class="ticker__dot"></span></span>
-        <span class="ticker__item"><span class="accent">OPERATIONS</span> <span class="ticker__dot"></span></span>
-        <span class="ticker__item">BUILD RELENTLESSLY <span class="ticker__dot"></span></span>
-        <span class="ticker__item"><span class="accent">COMPOUND CONSISTENTLY</span> <span class="ticker__dot"></span></span>
-        <!-- Duplicate set for seamless loop -->
-        <span class="ticker__item">CONTENT STRATEGY <span class="ticker__dot"></span></span>
-        <span class="ticker__item"><span class="accent">BRAND GROWTH</span> <span class="ticker__dot"></span></span>
-        <span class="ticker__item">MONETIZATION <span class="ticker__dot"></span></span>
-        <span class="ticker__item"><span class="accent">OPERATIONS</span> <span class="ticker__dot"></span></span>
-        <span class="ticker__item">BUILD RELENTLESSLY <span class="ticker__dot"></span></span>
-        <span class="ticker__item"><span class="accent">COMPOUND CONSISTENTLY</span> <span class="ticker__dot"></span></span>
-      </div>
-    </div>
-
-    <!-- Organic Curved Section Divider 3: Elements into Contact Band -->
-    <div class="curved-divider curved-divider--to-contact" aria-hidden="true">
-      <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
-        <path d="M0,90 C420,10 1020,10 1440,90 L1440,90 L0,90 Z" fill="var(--band-bg)"></path>
-      </svg>
-    </div>
-
-    <!-- ======================================================= CONTACT (dark band) -->
-    <section class="section band" id="contact" aria-labelledby="contact-title">
-      <div class="wrap contact__grid">
-        <div data-reveal>
-          <p class="eyebrow">Contact</p>
-          <h2 id="contact-title" class="contact">Let's talk on WhatsApp.</h2>
-          <p class="contact__lede">It's how our creators actually communicate. Message either of us — we reply ourselves.</p>
-        </div>
-
-        <div class="people" data-reveal style="--reveal-delay:.08s">
-          <div class="person">
-            <div>
-              <div class="person__name">Aryan Thakkar</div>
-              <div class="person__role">Founder</div>
-            </div>
-            <div class="person__actions">
-              <a class="btn" href="https://wa.me/919099939034?text=Hi%20Aryan%2C%20I%27d%20like%20to%20talk%20about%20growth." target="_blank" rel="noopener">WhatsApp</a>
-              <a class="btn btn--ghost" href="tel:+919099939034">Call</a>
-              <a class="btn btn--ghost" href="https://instagram.com/at261062" target="_blank" rel="noopener">Instagram</a>
-            </div>
-          </div>
-
-          <div class="person">
-            <div>
-              <div class="person__name">Rajdeep Malladeb</div>
-              <div class="person__role">Founder</div>
-            </div>
-            <div class="person__actions">
-              <a class="btn" href="https://wa.me/918108870798?text=Hi%20Rajdeep%2C%20I%27d%20like%20to%20talk%20about%20growth." target="_blank" rel="noopener">WhatsApp</a>
-              <a class="btn btn--ghost" href="tel:+918108870798">Call</a>
-              <a class="btn btn--ghost" href="https://instagram.com/raj117m" target="_blank" rel="noopener">Instagram</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ======================================================= FOOTER -->
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer__top">
-        <div>
-          <div class="footer__mark"><img src="assets/images/logo.png" alt="ATOMZ Logo" width="612" height="428" decoding="async" loading="lazy" class="footer__logo" />ATOM<span class="brand__z">Z</span></div>
-          <p class="footer__promise">We make growth inevitable.</p>
-        </div>
-        <div>
-          <p class="footer__philosophy">Build relentlessly.<br /><span class="accent">Compound consistently.</span></p>
-          <p class="footer__acr" aria-hidden="true">A · T · O · M · Z</p>
-        </div>
-      </div>
-      <div class="footer__bottom">
-        <span>© <span data-year>2026</span> ATOMZ · atomz.online</span>
-        <nav class="footer__nav" aria-label="Footer">
-          <a href="/work/">Work</a>
-          <a href="/audit/">Audit</a>
-          <a href="/writing/">Writing</a>
-          <a href="horizon-preview.html">Client Portal</a>
-          <a href="https://instagram.com/at261062" target="_blank" rel="noopener">Instagram (@at261062)</a>
-          <a href="https://instagram.com/raj117m" target="_blank" rel="noopener">Instagram (@raj117m)</a>
-          <a href="https://wa.me/919099939034" target="_blank" rel="noopener">WhatsApp</a>
-        </nav>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Sticky Bottom WhatsApp Bar on Phones (<=768px) -->
-  <aside class="sticky-bottom-bar" aria-label="Quick contact">
-    <a class="sticky-bottom-bar__btn" href="https://wa.me/919099939034" target="_blank" rel="noopener">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.82c0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.98-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43l-.48-.01c-.16 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.16 1.75 2.67 4.25 3.74.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
-      <span>WhatsApp us</span>
-    </a>
-  </aside>
-
-  <script src="assets/js/atomz.js" defer></script>
-</body>
-</html>
+  <button class="under" data-build>Put together a brief with Atom Zen</button></div></dialog></body></html>

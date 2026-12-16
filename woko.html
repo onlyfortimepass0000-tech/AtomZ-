@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WOKO — ATOMZ</title>
+<meta name="description" content="Which shelf needs a refill, and which one is holding your cash? WOKO uses sales and delivery times to plan what to order from each supplier.">
+<meta name="theme-color" content="#0a0807">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" type="image/svg+xml" href="assets/brand.svg">
+<link rel="preload" href="assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="main.css">
+<link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="pages.css"><script defer src="pages.js"></script><link rel="stylesheet" href="studio9.css"><link rel="stylesheet" href="orbit.css"></head>
+<body class="article-page" id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol id="wa" viewBox="0 0 24 24"><path d="M3 21.35l1.27-4.6A9.5 9.5 0 1 1 7.6 20z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.64 6.95c-.63 0-1.55 1.1-1.55 2.38 0 1.57 1.29 3.29 2.8 4.82 1.43 1.42 3.81 2.68 5.41 2.47 1.42-.19 2.17-1.37 2.03-2.39-.03-.19-2.53-1.46-2.79-1.34-.23.1-.85 1.16-1.24 1.24-.44.08-1.47-.6-2.12-1.19-.59-.53-1.38-1.54-1.47-1.98-.08-.32.95-1.04.95-1.39 0-.36-.92-2.46-1.14-2.56-.19-.09-.48-.06-.88-.06z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="7.5" height="7.5" rx="1.5"/><rect x="14" y="2.5" width="7.5" height="7.5" rx="1.5"/><rect x="2.5" y="14" width="7.5" height="7.5" rx="1.5"/><rect x="14" y="14" width="7.5" height="7.5" rx="1.5"/></symbol>
+<symbol id="spin" viewBox="0 0 26 24"><ellipse cx="13" cy="12" rx="5.8" ry="10.1" transform="rotate(36 13 12)"/><path d="M4 8C.4 10 .2 13.5 6.4 15.2c4.5 1.2 11.1 1.1 15.2-1 4-2 2.5-5.3-2.1-6.7"/><circle cx="20.5" cy="14.7" r="1.6" fill="currentColor"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="M12 0v24M0 12h24M3.52 3.52l16.96 16.96M3.52 20.48 20.48 3.52" stroke-width="4.4"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M4 17.2A9.5 9.5 0 1 1 8 20.6l-5 1z"/><path d="M8 11.8h.01m4 0h.01m4 0h.01" stroke-width="2.7"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 6 6"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M4 9v6M9 4v16M14 7v10M19 10v4" stroke-width="2"/></symbol>
+<symbol id="orbit" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></symbol>
+</svg>
+ <a class="skip" href="#example">Skip to example</a>
+ <header><div class="wrap head"><a class="identity" href="./#home"><img src="assets/brand.svg" alt="" width="48" height="34"><span>AtomZ</span></a><nav class="mainnav" aria-label="Other offerings"><a href="digital-assets.html">Digital assets</a><a href="sales-booster.html">Sales Booster</a><a href="beacon.html">ATOMZ Beacon</a></nav><div class="head-actions"><a class="pill ivory" href="./#contact">Let’s talk <i aria-hidden="true" class="ne8"></i></a></div></div><div class="progress"></div></header>
+ <main>
+ <section class="cover page-woko">
+ <div class="emblem10"><img src="assets/woko.webp" alt="" width="640" height="640"></div><div class="photo"><img src="img/3.webp" fetchpriority="high" width="756" height="500" alt=""></div>
+ <div class="wrap"><div class="label">Working Capital Optimizer</div><h1>WOKO</h1><p class="copy">Which shelf needs a refill, and which one is holding your cash? WOKO uses sales and delivery times to plan what to order from each supplier.</p><a class="pill hot" href="#example">Try a stock decision</a></div>
+ </section>
+ <div class="paper">
+ <section class="wrap section lab" id="example">
+ <div><p class="label"><b></b>How it works</p><h2>Would you<br><em>reorder?</em></h2><p class="copy">A shop expects to sell 12 gift boxes before its next delivery and wants three in reserve. Change the number on the shelf to see how many it needs to reach that target.</p></div>
+ <div class="example"><div class="calc" data-model="woko">
+  <span class="label"><b></b>Illustrative example</span>
+  <span class="metric">Boxes to reach target stock</span><output for="amount" aria-live="polite"></output><div class="formula"></div>
+  <label for="amount">Boxes on the shelf<strong id="current"></strong></label>
+  <input type="range" id="amount" min="0" max="30" value="8" step="1">
+  <div class="scale"><span>0</span><span>30</span></div>
+  </div><p class="footnote">Simplified example. A full WOKO order also checks incoming stock, supplier minimums and the cash available.</p></div>
+ </section>
+ <section class="wrap section process"><p class="label"><b></b>How WOKO works</p><article><h3>Read the shelf</h3><div><p class="copy">The Giving Creations configuration covers 80 handcrafted products from eight artisan suppliers. WOKO reads sales, allows for festivals and learns how long deliveries actually take.</p></div></article><article><h3>Build one order per supplier</h3><div><p class="copy">WOKO groups items into weekly, fortnightly or monthly orders, checks minimum quantities and works within a cash budget. The shop can review a single WhatsApp order for each supplier.</p></div></article><article><h3>Spot where cash is stuck</h3><div><p class="copy">The owner can see slow stock, items that lose money on each sale and products at risk of running out. Each item comes with an explanation of what to change.</p></div></article><article><h3>Read the stock health score</h3><div><p class="copy">The EQI score gives up to 50 points for products within their target range, 30 for keeping cash out of slow stock and 20 for avoiding sell-outs. WOKO marks a score of 85 or higher as balanced.</p></div></article></section>
+ </div>
+ </main>
+ <footer class="dark"><div class="wrap section"><h2>Which products keep catching you out<em>?</em></h2>
+ <div class="actions"><a class="pill hot" href="https://wa.me/919099939034?text=Hi%20ATOMZ%2C%20I%E2%80%99d%20like%20to%20discuss%20WOKO%20for%20my%20business." target="_blank" rel="noopener"><svg class="ico"><use href="#wa"/></svg>Talk to us about WOKO</a><a class="pill glass" href="./#projects">Selected projects</a></div>
+ <div class="endline"><a class="identity" href="./#home"><img src="assets/brand.svg" alt="" width="48" height="34"><span>AtomZ</span></a><nav><a href="digital-assets.html">Digital assets</a><a href="sales-booster.html">Sales Booster</a><a href="beacon.html">ATOMZ Beacon</a></nav><a href="#top">Back to top</a></div></div></footer>
+ <nav aria-label="Studio" class="dock">
+ <div class="track" style="--pos:1"><span class="selection"></span>
+ <a href="./#home"><svg class="ico" viewBox="0 0 24 24"><path d="M3 10 12 2.9 21 10v9a2 2 0 0 1-2 2h-4v-6.2H9V21H5a2 2 0 0 1-2-2Z"/></svg>Home</a>
+ <a href="./#suite" aria-current="page"><svg class="ico" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7Zm-10 10 10 5 10-5M2 17l10 5 10-5"/></svg>Suite</a>
+ <a href="./#projects"><svg class="ico" viewBox="0 0 24 24"><rect x="2" y="6.5" width="20" height="14.5" rx="3"/><path d="M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M2 11q10 5 20 0m-10 1v3"/></svg>Projects</a>
+ <a href="./#studio"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>Studio</a></div></nav></body></html>
