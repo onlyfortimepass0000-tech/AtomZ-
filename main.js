@@ -44,7 +44,7 @@ function route(){
  if(key==='project'&&Object.hasOwn(projects,id)){
   view='projects';layer=detail
   const p=projects[id]
-  $('#case').innerHTML='<div class="live8"></div><div class="articlecopy"><p class="label"><b></b>'+esc(p.sub)+'</p><h2 id="detail-title">'+esc(p.name)+'<em>.</em></h2><p>'+esc(p.line)+'</p>'+contact(p.name)+'</div>'
+  $('#case').innerHTML='<div class="live8"></div><div class="articlecopy"><p class="label"><b></b>'+esc(p.sub)+'</p><h2 id="detail-title">'+esc(p.name)+'<em>.</em></h2><p>'+esc(p.line)+'</p>'+(p.more?'<p>'+esc(p.more)+'</p><ul class="x-points">'+p.features.map(f=>'<li>'+esc(f)+'</li>').join('')+'</ul>':'')+contact(p.name)+'</div>'
   mountPreview($('.live8'),id)
  }
  if(key==='build'){layer=zen;view='suite';updateBrief(1)}
@@ -123,7 +123,6 @@ window.addEventListener('hashchange',route)
 route()
 
 const $carousel=$('.carousel10'),shelf=$('.riser10'),cards=$$('.card10'),meter=$('.meter10 i')
-$('[data-shelf]').onclick=()=>home.scrollTo({top:shelf.offsetTop-$('header').offsetHeight,behavior:quiet()?'instant':'smooth'})
 let spacing=0,shelfFrame=0
 function shelfMove(){
  shelfFrame=0

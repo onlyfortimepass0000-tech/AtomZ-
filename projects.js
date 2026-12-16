@@ -6,7 +6,13 @@ const projects={
    "food",
    "social"
   ],
-  "sub": "Wi-Fi and loyalty rewards · Live"
+  "sub": "Wi-Fi and loyalty rewards · Live",
+  "more": "Built for a café that wants a first-time visitor to have a reason to come back.",
+  "features": [
+   "Wi-Fi check-in as the entry point",
+   "A quick game while waiting",
+   "Coin balance saved for the next visit"
+  ]
  },
  "18": {
   "name": "KILO",
@@ -15,7 +21,13 @@ const projects={
    "gym",
    "staff"
   ],
-  "sub": "Gym management and training"
+  "sub": "Gym management and training",
+  "more": "A pitch demo where all four views read the same data, so a member’s check-in appears for the trainer and owner.",
+  "features": [
+   "Member: check-in, workout log with rest timer, progress",
+   "Beginner: a few questions create a starting plan",
+   "Trainer and owner: attendance, plans, footfall and renewals"
+  ]
  },
  "21": {
   "name": "Meats & Plants Shop OS",
@@ -24,7 +36,13 @@ const projects={
    "staff",
    "food"
   ],
-  "sub": "Restaurant operations"
+  "sub": "Restaurant operations",
+  "more": "An operations view for a café kitchen and floor, shown here with sample data.",
+  "features": [
+   "Sales for the day",
+   "Low-stock list",
+   "Who is on shift and attendance"
+  ]
  },
  "7": {
   "name": "Moko v7",
@@ -33,7 +51,13 @@ const projects={
    "food",
    "social"
   ],
-  "sub": "Café club and games"
+  "sub": "Café club and games",
+  "more": "The seventh round of the Moko idea. Each version tested a different reason to return, and this one keeps the rules short.",
+  "features": [
+   "Swipe game and timing challenge",
+   "One stamp per visit",
+   "Reward limit of 20% of a bill, so the café’s margin is protected"
+  ]
  },
  "15": {
   "name": "Basil House",
@@ -41,7 +65,13 @@ const projects={
   "types": [
    "food"
   ],
-  "sub": "Bistro website"
+  "sub": "Bistro website",
+  "more": "Shown online as a preview that runs in the browser with sample data.",
+  "features": [
+   "Guest ordering app",
+   "Owner overview",
+   "Floor tools for staff"
+  ]
  },
  "19": {
   "name": "Pulse Gym OS",
@@ -50,7 +80,13 @@ const projects={
    "gym",
    "staff"
   ],
-  "sub": "Gym management software"
+  "sub": "Gym management software",
+  "more": "Software for the front desk, the coaches and the owner of a gym.",
+  "features": [
+   "Rotating QR pass at the entrance",
+   "Live floor count and busiest-hour map",
+   "Plan status with a grace period and expiry"
+  ]
  },
  "14": {
   "name": "SM Cafinity",
@@ -58,7 +94,13 @@ const projects={
   "types": [
    "food"
   ],
-  "sub": "Table ordering and staff queue"
+  "sub": "Table ordering and staff queue",
+  "more": "A working demonstration with one backend and a database, so the guest screen and the staff screen see the same order.",
+  "features": [
+   "QR cards for each table",
+   "Staff queue that updates as orders arrive",
+   "Orders, payments and loyalty stored on the server"
+  ]
  },
  "17": {
   "name": "Kims Cafe",
@@ -66,7 +108,13 @@ const projects={
   "types": [
    "food"
   ],
-  "sub": "CafeFlow restaurant till"
+  "sub": "CafeFlow restaurant till",
+  "more": "CafeFlow is made for a busy floor, where the till has to know what every table is doing.",
+  "features": [
+   "20-table floor view showing free, occupied and paid",
+   "Menu search, item notes and out-of-stock marks",
+   "UPI, cash, card, wallet or pay later"
+  ]
  },
  "20": {
   "name": "Attendance & payroll",
@@ -74,6 +122,12 @@ const projects={
   "types": [
    "staff"
   ],
-  "sub": "Salary calculator and register"
+  "sub": "Salary calculator and register",
+  "more": "Built so that the pay figure can be traced back to the days in the register.",
+  "features": [
+   "Mobile staff check-in",
+   "Monthly attendance register",
+   "Salary worked out by fixed rules, the same way every month"
+  ]
  }
 };
