@@ -131,7 +131,7 @@ function shelfMove(){
  meter.style.transform='translateX('+(pos*100)+'%)'
  cards.forEach((item,i)=>{
   const distance=Math.min(1,Math.max(-1,i-pos))
-  item.firstElementChild.nextElementSibling.style.transform=quiet()||innerWidth>760?'none':'perspective(580px) translateY('+Math.abs(distance)*12+'px) rotateY('+(-distance*44)+'deg) scale('+(1-.23*Math.abs(distance))+')'
+  item.querySelector('.gem10').style.transform=quiet()||innerWidth>760?'none':'perspective(580px) translateY('+Math.abs(distance)*12+'px) rotateY('+(-distance*44)+'deg) scale('+(1-.23*Math.abs(distance))+')'
  })
  $$('[data-shift]').forEach((b,i)=>b.disabled=i?pos>1.98:pos<.02)
 }
